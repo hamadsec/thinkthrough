@@ -12,7 +12,7 @@
     "openapi": "pnpm build && node dist/openapi.js"
   },
   "dependencies": {
-    "@hono/node-server": "2.1.5",
+    "@hono/node-server": "2.1.6",
     "@hono/zod-openapi": "1.6.3",
     "@thinkthrough/core": "workspace:*",
     "hono": "4.13.13",
